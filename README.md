@@ -5,7 +5,7 @@ e-mail, phone, a message and a file. The message is saved, the file is stored pr
 the team gets an e-mail they can reply to directly.
 
 I first built this in 2020 on Laravel 7 as a hiring exercise, and rewrote it in 2026. The
-[original](https://github.com/Nnayara7/formularioContato/tree/a6451db) is still in the
+[original](https://github.com/Nnayara7/formularioContato/tree/e207d1c) is still in the
 history, and the [comparison](#what-changed-from-the-2020-version) at the end shows what
 changed.
 
